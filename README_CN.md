@@ -60,11 +60,6 @@ DM 版本套件方案：
 - [Hugging Face LeRobot](https://github.com/huggingface/lerobot) —— 优秀的端到端机器人学习框架
 - [NVIDIA Isaac Sim](https://developer.nvidia.com/isaac/sim) —— 强大的机器人仿真与合成数据平台
 
-** 核心硬件伙伴**
-
-- [达妙科技 Damiao Technology](https://www.damiaokeji.com/)
-- [灵足时代 Robstride](https://robstride.com/)
-
 ** 致敬先驱项目**
 
 - [OpenArm](https://openarm.dev/)
@@ -72,5 +67,5 @@ DM 版本套件方案：
 
 ## 联系我们
 
-- **开源进度 & 技术支持** —— 张女士：[support1@foxtechrobot.com](mailto:support1@foxtechrobot.com)
-- **未来合作 & 轻量化定制** —— 张女士：[support1@foxtechrobot.com](mailto:support1@foxtechrobot.com)
+- **开源进度 & 技术支持** —— [support1@foxtechrobot.com](mailto:support1@foxtechrobot.com)
+- **未来合作 & 轻量化定制** —— [support1@foxtechrobot.com](mailto:support1@foxtechrobot.com)

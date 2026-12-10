@@ -63,11 +63,6 @@ DM-version kit options:
 - [Hugging Face LeRobot](https://github.com/huggingface/lerobot) —— An excellent end-to-end robot learning framework
 - [NVIDIA Isaac Sim](https://developer.nvidia.com/isaac/sim) —— A powerful robot simulation and synthetic data platform
 
-**Core Hardware Partners**
-
-- [Damiao Technology](https://www.damiaokeji.com/)
-- [Robstride](https://robstride.com/)
-
 **Tribute to Pioneering Projects**
 
 - [OpenArm](https://openarm.dev/)
@@ -75,5 +70,5 @@ DM-version kit options:
 
 ## Contact Us
 
-- **Open Source Progress & Technical Support** —— Anni Zhang: [support1@foxtechrobot.com](mailto:support1@foxtechrobot.com)
-- **Future Collaboration & Lightweight Customization** —— Anni Zhang: [support1@foxtechrobot.com](mailto:support1@foxtechrobot.com)
+- **Open Source Progress & Technical Support** —— [support1@foxtechrobot.com](mailto:support1@foxtechrobot.com)
+- **Future Collaboration & Lightweight Customization** —— [support1@foxtechrobot.com](mailto:support1@foxtechrobot.com)
