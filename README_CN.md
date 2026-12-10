@@ -4,9 +4,9 @@
 
 <img src="./img/Agility-A1-Black-Version__53260.webp" alt="Agility-A1 Banner" width="600">
 
-[![ROS](https://img.shields.io/badge/ROS-Humble-orange.svg)](#%EF%B8%8F-开源路线图)
-[![LeRobot](https://img.shields.io/badge/Framework-LeRobot-yellow.svg)](#%EF%B8%8F-开源路线图)
-[![Isaac Sim](https://img.shields.io/badge/Framework-Isaac%20Sim-yellow.svg)](#%EF%B8%8F-开源路线图)
+[![ROS](https://img.shields.io/badge/ROS-Humble-orange.svg)](#-开源路线图)
+[![LeRobot](https://img.shields.io/badge/Framework-LeRobot-yellow.svg)](#-开源路线图)
+[![Isaac Sim](https://img.shields.io/badge/Framework-Isaac%20Sim-yellow.svg)](#-开源路线图)
 [![商用合作](https://img.shields.io/badge/Commercial-Contact%20Us-red.svg)](mailto:844219958@qq.com)
 
 [简体中文](README_CN.md) · [English](README.md) 
