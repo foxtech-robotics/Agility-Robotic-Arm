@@ -2,7 +2,7 @@
 
 # Agility Robotic Arm based on the OpenArm
 
-<img src="./img/Agility-A1-Black-Version__53260.webp" alt="Agility-A1 Banner" width="1000">
+<img src="./img/Agility-A1-Black-Version__53260.webp" alt="Agility-A1 Banner" width="600">
 
 [![ROS](https://img.shields.io/badge/ROS-Humble-orange.svg)](#%EF%B8%8F-开源路线图)
 [![LeRobot](https://img.shields.io/badge/Framework-LeRobot-yellow.svg)](#%EF%B8%8F-开源路线图)
