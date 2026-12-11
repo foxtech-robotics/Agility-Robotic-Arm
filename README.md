@@ -17,11 +17,11 @@
 
 ## Table of Contents
 
-- [Project Overview](#-project-overview)
-- [How to Get It](#-how-to-get-it)
-- [Motor Kit](#-motor-kit)
-- [Acknowledgements](#-acknowledgements)
-- [Contact Us](#-contact-us)
+- [Project Overview](#project-overview)
+- [How to Get It](#how-to-get-it)
+- [Motor Kit](#motor-kit)
+- [Acknowledgements](#acknowledgements)
+- [Contact Us](#contact-us)
 
 ---
 
